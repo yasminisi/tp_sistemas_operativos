@@ -1,0 +1,20 @@
+# === Archivos del Sistema de Archivos (Disco Virtual Externo) ===
+storage/files/
+storage/physical_blocks/
+storage/bitmap.bin
+
+# === Archivos de Compilación de C ===
+**/bin/
+**/obj/
+**/*.o
+**/*.d
+
+# === Archivos de Configuración del Editor ===
+.vscode/
+**/.vscode/
+*.code-workspace
+
+# === Logs y Temporales ===
+**/*.log
+**/*.txt
+**/*.swp
